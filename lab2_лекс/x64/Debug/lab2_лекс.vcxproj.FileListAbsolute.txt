@@ -1,0 +1,9 @@
+C:\Users\victo\source\repos\lab2_лекс\lab2_лекс\x64\Debug\lab2_лекс.vcxproj.AssemblyReference.cache
+C:\Users\victo\source\repos\lab2_лекс\lab2_лекс\x64\Debug\lab2лекс.Form1.resources
+C:\Users\victo\source\repos\lab2_лекс\lab2_лекс\x64\Debug\lab2_лекс.vcxproj.GenerateResource.cache
+C:\Users\victo\source\repos\lab2_лекс — копия\lab2_лекс\x64\Debug\lab2_лекс.vcxproj.AssemblyReference.cache
+C:\Users\victo\source\repos\lab2_лекс — копия\lab2_лекс\x64\Debug\lab2лекс.Form1.resources
+C:\Users\victo\source\repos\lab2_лекс — копия\lab2_лекс\x64\Debug\lab2_лекс.vcxproj.GenerateResource.cache
+C:\Users\victo\source\repos\lab2_лекс — копия — копия\lab2_лекс\x64\Debug\lab2_лекс.vcxproj.AssemblyReference.cache
+C:\Users\victo\source\repos\lab2_лекс — копия — копия\lab2_лекс\x64\Debug\lab2лекс.Form1.resources
+C:\Users\victo\source\repos\lab2_лекс — копия — копия\lab2_лекс\x64\Debug\lab2_лекс.vcxproj.GenerateResource.cache
